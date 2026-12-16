@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#142a52">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Instituto Bíblico Antioquia - Sistema Académico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- LANDING / LOGIN -->
+  <div id="landing" class="landing">
+    <header class="landing-header">
+      <div class="brand">
+        <div class="logo" aria-label="Logo Instituto Bíblico Antioquia" id="header-logo-mount"></div>
+        <div class="brand-text">
+          <span class="brand-name">ANTIOQUIA</span>
+          <span class="brand-sub">Instituto Bíblico</span>
+        </div>
+        <div class="logo logo-icipar" aria-label="Logo ICIPAR" id="header-logo-icipar"></div>
+      </div>
+      <nav class="landing-nav">
+        <a href="#anuncios-publicos" class="nav-link">Anuncios</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <button class="btn btn-gold btn-sm" id="btn-show-login" onclick="(function(){var m=document.getElementById('login-modal'); ['login-form','forgot-form','register-form','reset-form'].forEach(function(id){var el=document.getElementById(id); if(el) el.classList.toggle('hidden', id!=='login-form');}); if(m){m.classList.add('show'); m.style.display='flex';}})(); return false;">Iniciar sesión</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Formando siervos para la obra</p>
+        <h1>Sistema Académico <span class="gold">Antioquia</span></h1>
+        <p class="hero-lead">Plataforma integral para la gestión académica del Instituto Bíblico Antioquia. Consulta calificaciones, horarios, kardex y mantente al día con los anuncios institucionales.</p>
+        <div class="hero-actions">
+          <button class="btn btn-gold" id="btn-hero-login" onclick="(function(){var m=document.getElementById('login-modal'); if(m){m.classList.add('show'); m.style.display='flex';}})(); return false;">Acceder al portal</button>
+          <a href="#anuncios-publicos" class="btn btn-outline">Ver anuncios</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">Perfiles de acceso</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Gestión en línea</span></div>
+          <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Consulta disponible</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="logo-hero-wrap">
+          <div class="logo-glow"></div>
+          <div id="hero-logo-mount" class="logo-hero-mount"></div>
+        </div>
+        <p class="motto">"En Antioquia fueron llamados cristianos por primera vez" <span>— Hechos 11:26</span></p>
+      </div>
+    </section>
+
+    <section class="announcements-public" id="anuncios-publicos">
+      <div class="section-head">
+        <p class="eyebrow">Comunicados</p>
+        <h2>Anuncios y avisos</h2>
+        <p class="section-lead">Mantente informado sobre inscripciones, fechas importantes y actividades del instituto.</p>
+      </div>
+      <div class="announcements-grid" id="public-announcements">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3L1 9l11 6 9-4.91V17"/><path d="M5 13.18v4L12 21l7-3.82v-4"/></svg>
+          </div>
+          <h3>Formación bíblica</h3>
+          <p>Programas de estudio diseñados para el crecimiento espiritual y ministerial.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Control académico</h3>
+          <p>Consulta calificaciones, kardex y estado académico en un solo lugar.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Comunidad</h3>
+          <p>Alumnos, maestros y administración conectados en una misma plataforma.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="landing-footer">
+      <div class="footer-brand">
+        <span class="brand-name">ANTIOQUIA</span>
+        <span class="brand-sub">Instituto Bíblico</span>
+      </div>
+      <p>© 2026 Instituto Bíblico Antioquia. Sistema de Gestión Académica.</p>
+    </footer>
+  </div>
+  <!-- LOGIN MODAL -->
+  <div class="modal-overlay" id="login-modal">
+    <div class="modal login-modal">
+      <button class="modal-close" id="login-close" aria-label="Cerrar">&times;</button>
+      <div class="login-modal-header">
+        <div class="logo-sm" id="login-logo-mount"></div>
+        <h2>Iniciar sesión</h2>
+        <p>Accede con tu correo institucional</p>
+      </div>
+      <form id="login-form" class="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email">Correo institucional / Matrícula</label>
+          <input type="text" id="login-email" placeholder="ej. A2024-001@antioquia.edu" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Contraseña</label>
+          <div class="input-pass">
+            <input type="password" id="login-password" placeholder="Tu contraseña" autocomplete="current-password" required>
+            <button type="button" class="toggle-pass" id="toggle-pass" aria-label="Mostrar contraseña">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="form-error" id="login-error" role="alert"></p>
+        <button type="submit" class="btn btn-gold btn-block">Entrar al sistema</button>
+        <div class="login-links">
+          <button type="button" class="link-btn" id="btn-show-forgot">¿Olvidaste tu contraseña?</button>
+          <button type="button" class="link-btn" id="btn-show-register">Crear cuenta (alumno)</button>
+        </div>
+      </form>
+
+      <form id="forgot-form" class="login-form hidden" novalidate>
+        <p class="form-help">Ingresa tu correo o matrícula y te enviaremos un enlace para restablecer tu contraseña.</p>
+        <div class="form-group">
+          <label for="forgot-email">Correo institucional / Matrícula</label>
+          <input type="text" id="forgot-email" placeholder="ej. A2024-001@antioquia.edu" required>
+        </div>
+        <p class="form-error" id="forgot-error" role="alert"></p>
+        <p class="form-success" id="forgot-success" role="status"></p>
+        <button type="submit" class="btn btn-gold btn-block">Enviar enlace de recuperación</button>
+        <div class="login-links"><button type="button" class="link-btn" id="btn-back-login-1">Volver a iniciar sesión</button></div>
+      </form>
+
+      <form id="register-form" class="login-form hidden" novalidate>
+        <p class="form-help">Registro de alumno. Usa tu matrícula y correo institucional.</p>
+        <div class="form-row-1">
+          <div class="form-group">
+            <label for="reg-nombre">Nombre completo</label>
+            <input type="text" id="reg-nombre" required>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="reg-matricula">Matrícula</label>
+            <input type="text" id="reg-matricula" placeholder="A2026-001" required>
+          </div>
+          <div class="form-group">
+            <label for="reg-semestre">Semestre</label>
+            <select id="reg-semestre"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">Correo institucional</label>
+          <input type="email" id="reg-email" placeholder="matricula@antioquia.edu" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-carrera">Carrera / Programa</label>
+          <input type="text" id="reg-carrera" value="Licenciatura en Teología">
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="reg-password">Contraseña</label>
+            <input type="password" id="reg-password" required minlength="6" placeholder="Mínimo 6 caracteres">
+          </div>
+          <div class="form-group">
+            <label for="reg-password2">Confirmar contraseña</label>
+            <input type="password" id="reg-password2" required minlength="6">
+          </div>
+        </div>
+        <p class="form-error" id="register-error" role="alert"></p>
+        <p class="form-success" id="register-success" role="status"></p>
+        <button type="submit" class="btn btn-gold btn-block">Crear mi cuenta</button>
+        <div class="login-links"><button type="button" class="link-btn" id="btn-back-login-2">Ya tengo cuenta / Iniciar sesión</button></div>
+      </form>
+
+      <form id="reset-form" class="login-form hidden" novalidate>
+        <p class="form-help">Crea una nueva contraseña para tu cuenta.</p>
+        <input type="hidden" id="reset-token">
+        <div class="form-group">
+          <label for="reset-password">Nueva contraseña</label>
+          <input type="password" id="reset-password" required minlength="6" placeholder="Mínimo 6 caracteres">
+        </div>
+        <div class="form-group">
+          <label for="reset-password2">Confirmar nueva contraseña</label>
+          <input type="password" id="reset-password2" required minlength="6">
+        </div>
+        <p class="form-error" id="reset-error" role="alert"></p>
+        <p class="form-success" id="reset-success" role="status"></p>
+        <button type="submit" class="btn btn-gold btn-block">Guardar nueva contraseña</button>
+        <div class="login-links"><button type="button" class="link-btn" id="btn-back-login-3">Volver a iniciar sesión</button></div>
+      </form>
+
+      <div class="login-demo">
+        <p class="demo-title">Cuentas de demostración:</p>
+        <div class="demo-accounts">
+          <button type="button" class="demo-chip" data-email="admin@antioquia.edu" data-pass="admin123"><span class="chip-role admin">Admin</span> admin@antioquia.edu</button>
+          <button type="button" class="demo-chip" data-email="maestro@antioquia.edu" data-pass="maestro123"><span class="chip-role maestro">Maestro</span> maestro@antioquia.edu</button>
+          <button type="button" class="demo-chip" data-email="A2024-001@antioquia.edu" data-pass="alumno123"><span class="chip-role alumno">Alumno</span> A2024-001@antioquia.edu</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- APP (SISTEMA) -->
+  <div id="app" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="logo-sm" id="sidebar-logo-mount"></div>
+        <div class="brand-text">
+          <span class="brand-name">ANTIOQUIA</span>
+          <span class="brand-sub">Instituto Bíblico</span>
+        </div>
+      </div>
+      <div class="sidebar-user">
+        <div class="user-avatar" id="sidebar-avatar">A</div>
+        <div class="user-info">
+          <span class="user-name" id="sidebar-user-name">Usuario</span>
+          <span class="user-role-badge" id="sidebar-user-role">Rol</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- Rendered by JS based on role -->
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout" id="btn-logout">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          <span>Cerrar sesión</span>
+        </button>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menú">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1 id="page-title">Panel principal</h1>
+          <p id="page-subtitle" class="topbar-subtitle">Bienvenido al sistema académico</p>
+        </div>
+        <div class="topbar-right">
+          <span class="topbar-date" id="topbar-date"></span>
+          <div class="topbar-avatar" id="topbar-avatar">A</div>
+        </div>
+      </header>
+
+      <main class="content" id="main-content">
+        <!-- VIEWS -->
+        <!-- DASHBOARD -->
+        <section class="view" id="view-dashboard">
+          <div class="welcome-banner">
+            <div class="welcome-text">
+              <p class="eyebrow">Panel principal</p>
+              <h2 id="welcome-heading">Bienvenido</h2>
+              <p id="welcome-sub">Aquí tienes un resumen de tu actividad académica.</p>
+            </div>
+            <div class="welcome-mark" id="welcome-logo-mount"></div>
+          </div>
+          <div class="stats-grid" id="dashboard-stats"></div>
+          <div class="dashboard-grid">
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Anuncios recientes</h3>
+                <button class="link-btn" data-goto="anuncios">Ver todos</button>
+              </div>
+              <div class="panel-body" id="dashboard-announcements"></div>
+            </div>
+            <div class="panel">
+              <div class="panel-header">
+                <h3 id="dashboard-side-title">Actividad</h3>
+              </div>
+              <div class="panel-body" id="dashboard-side"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PERFIL -->
+        <section class="view hidden" id="view-perfil">
+          <div class="profile-layout">
+            <div class="panel profile-card">
+              <div class="profile-hero">
+                <div class="profile-avatar" id="profile-avatar">A</div>
+                <div class="profile-hero-info">
+                  <h2 id="profile-name">Nombre</h2>
+                  <p id="profile-role" class="profile-role">Rol</p>
+                  <p id="profile-matricula" class="profile-matricula"></p>
+                </div>
+              </div>
+              <div class="profile-details" id="profile-details"></div>
+            </div>
+            <div class="panel">
+              <div class="panel-header"><h3>Información académica</h3></div>
+              <div class="panel-body" id="profile-academic"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MIS CALIFICACIONES (ALUMNO) -->
+        <section class="view hidden" id="view-mis-calificaciones">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Mis calificaciones</h3>
+              <div class="panel-actions">
+                <select id="alumno-semestre-filter" class="input-select"></select>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="table" id="alumno-grades-table">
+                  <thead>
+                    <tr>
+                      <th>Materia</th>
+                      <th>Maestro</th>
+                      <th>Parcial 1</th>
+                      <th>Parcial 2</th>
+                      <th>Trabajos</th>
+                      <th>Examen final</th>
+                      <th>Promedio</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody id="alumno-grades-body"></tbody>
+                </table>
+              </div>
+              <div class="grades-summary" id="alumno-grades-summary"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- KARDEX (ALUMNO) -->
+        <section class="view hidden" id="view-kardex">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Kardex y estado académico</h3>
+              <div class="panel-actions">
+                <button class="btn btn-gold btn-sm" id="btn-download-kardex">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-2px;margin-right:6px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Descargar kardex (PDF)
+                </button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="kardex-student-info" id="kardex-student-info"></div>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Clave</th>
+                      <th>Materia</th>
+                      <th>Semestre</th>
+                      <th>Créditos</th>
+                      <th>Calificación</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody id="kardex-body"></tbody>
+                </table>
+              </div>
+              <div class="kardex-summary" id="kardex-summary"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ADEUDOS (ALUMNO) -->
+        <section class="view hidden" id="view-adeudos">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Adeudo de materias</h3>
+              <p class="panel-sub">Materias pendientes, reprobadas o por cursar</p>
+            </div>
+            <div class="panel-body">
+              <div class="adeudo-summary" id="adeudo-summary"></div>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Clave</th>
+                      <th>Materia</th>
+                      <th>Semestre</th>
+                      <th>Motivo</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adeudo-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HORARIO (ALUMNO) -->
+        <section class="view hidden" id="view-horario">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Mi horario</h3>
+              <p class="panel-sub" id="horario-sub">Horario del semestre actual</p>
+            </div>
+            <div class="panel-body">
+              <div class="schedule-grid" id="horario-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CAPTURA DE CALIFICACIONES (MAESTRO) -->
+        <section class="view hidden" id="view-captura">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Captura de calificaciones</h3>
+              <div class="panel-actions">
+                <select id="captura-materia" class="input-select"></select>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="rubric-config" id="rubric-config">
+                <div class="rubric-header">
+                  <div>
+                    <h4>Configuración de rúbrica / porcentajes</h4>
+                    <p class="muted">Define el peso de cada criterio. El total debe sumar 100%.</p>
+                  </div>
+                  <div class="rubric-total" id="rubric-total">Total: 100%</div>
+                </div>
+                <div class="rubric-grid" id="rubric-grid"></div>
+              </div>
+              <div class="table-wrap">
+                <table class="table" id="captura-table">
+                  <thead id="captura-thead"></thead>
+                  <tbody id="captura-tbody"></tbody>
+                </table>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-gold" id="btn-save-grades">Guardar calificaciones</button>
+                <button class="btn btn-outline" id="btn-notify-grades">Guardar y notificar alumnos por correo</button>
+              </div>
+              <p class="muted note-text">* Al notificar, se enviará un correo al alumno con el enlace para descargar su kardex y estado académico (simulado en esta demo).</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- MIS MATERIAS (MAESTRO) -->
+        <section class="view hidden" id="view-mis-materias">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Mis materias asignadas</h3>
+            </div>
+            <div class="panel-body">
+              <div class="cards-grid" id="maestro-materias-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ALUMNOS (MAESTRO/ADMIN) -->
+        <section class="view hidden" id="view-alumnos">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Alumnos</h3>
+              <div class="panel-actions">
+                <input type="text" id="alumnos-search" class="input-text" placeholder="Buscar alumno...">
+                <button class="btn btn-gold btn-sm" id="btn-add-alumno">+ Nuevo alumno</button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Matrícula</th>
+                      <th>Nombre</th>
+                      <th>Correo</th>
+                      <th>Semestre</th>
+                      <th>Carrera</th>
+                      <th>Estado</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="alumnos-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MAESTROS (ADMIN) -->
+        <section class="view hidden" id="view-maestros">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Maestros</h3>
+              <div class="panel-actions">
+                <button class="btn btn-gold btn-sm" id="btn-add-maestro">+ Nuevo maestro</button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Nombre</th>
+                      <th>Correo</th>
+                      <th>Especialidad</th>
+                      <th>Materias</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="maestros-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MATERIAS (ADMIN) -->
+        <section class="view hidden" id="view-materias">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Materias</h3>
+              <div class="panel-actions">
+                <button class="btn btn-gold btn-sm" id="btn-add-materia">+ Nueva materia</button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Clave</th>
+                      <th>Materia</th>
+                      <th>Semestre</th>
+                      <th>Créditos</th>
+                      <th>Maestro</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="materias-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HORARIOS (ADMIN) -->
+        <section class="view hidden" id="view-horarios">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Carga de horarios</h3>
+              <div class="panel-actions">
+                <button class="btn btn-gold btn-sm" id="btn-add-horario">+ Agregar horario</button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Materia</th>
+                      <th>Maestro</th>
+                      <th>Día</th>
+                      <th>Hora</th>
+                      <th>Aula</th>
+                      <th>Semestre</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody id="horarios-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ANUNCIOS (ADMIN GESTION) -->
+        <section class="view hidden" id="view-anuncios">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Anuncios y comunicados</h3>
+              <div class="panel-actions" id="anuncios-admin-actions">
+                <button class="btn btn-gold btn-sm" id="btn-add-anuncio">+ Nuevo anuncio</button>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="announcements-list" id="anuncios-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- REPORTES / ESTADO ACADEMICO (ADMIN) -->
+        <section class="view hidden" id="view-reportes">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Estado académico general</h3>
+              <div class="panel-actions">
+                <select id="reporte-semestre" class="input-select">
+                  <option value="todos">Todos los semestres</option>
+                  <option value="1">1er Semestre</option>
+                  <option value="2">2do Semestre</option>
+                  <option value="3">3er Semestre</option>
+                </select>
+              </div>
+            </div>
+            <div class="panel-body">
+              <div class="stats-grid" id="reportes-stats"></div>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Matrícula</th>
+                      <th>Alumno</th>
+                      <th>Semestre</th>
+                      <th>Materias cursadas</th>
+                      <th>Promedio general</th>
+                      <th>Adeudos</th>
+                      <th>Estado</th>
+                    </tr>
+                  </thead>
+                  <tbody id="reportes-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- GENERIC MODAL -->
+  <div class="modal-overlay" id="form-modal">
+    <div class="modal">
+      <button class="modal-close" id="form-modal-close" aria-label="Cerrar">&times;</button>
+      <div class="modal-header">
+        <h2 id="form-modal-title">Formulario</h2>
+        <p id="form-modal-sub" class="modal-sub"></p>
+      </div>
+      <form id="generic-form" class="generic-form" novalidate></form>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="js/app.js?v=2"></script>
+  <script>
+    // Fallback de seguridad: asegura funcionamiento basico del login aunque falle algo externo
+    (function () {
+      function openLogin() {
+        var m = document.getElementById("login-modal");
+        if (m) { m.classList.add("show"); m.style.display = "flex"; }
+      }
+      function closeLogin() {
+        var m = document.getElementById("login-modal");
+        if (m) { m.classList.remove("show"); m.style.display = ""; }
+      }
+      document.addEventListener("DOMContentLoaded", function () {
+        var b1 = document.getElementById("btn-show-login");
+        var b2 = document.getElementById("btn-hero-login");
+        var bc = document.getElementById("login-close");
+        var ov = document.getElementById("login-modal");
+        if (b1) b1.addEventListener("click", function (e) { e.preventDefault(); openLogin(); });
+        if (b2) b2.addEventListener("click", function (e) { e.preventDefault(); openLogin(); });
+        if (bc) bc.addEventListener("click", function (e) { e.preventDefault(); closeLogin(); });
+        if (ov) ov.addEventListener("click", function (e) { if (e.target === ov) closeLogin(); });
+      });
+    })();
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,47 @@
+﻿function openAlumnoForm(id) {
+    const a = id ? getUser(id) : null;
+    openGenericForm({
+      title: a ? 'Editar alumno' : 'Nuevo alumno',
+      sub: 'Completa la información del alumno. El correo/matrícula se usará para iniciar sesión.',
+      submitLabel: a ? 'Guardar cambios' : 'Crear alumno',
+      fields: [
+        { name: 'nombre', label: 'Nombre completo', value: a?.nombre || '', required: true },
+        { name: 'matricula', label: 'Matrícula', value: a?.matricula || '', required: true, placeholder: 'Ej. A2026-010' },
+        { name: 'email', label: 'Correo institucional', value: a?.email || '', type: 'email', required: true, placeholder: 'matricula@antioquia.edu' },
+        { name: 'password', label: 'Contraseña', value: a?.password || '', type: 'text', required: true, hint: 'El alumno usará esta contraseña para entrar.' },
+        { name: 'semestre', label: 'Semestre', value: a?.semestre || 1, type: 'number', required: true },
+        { name: 'carrera', label: 'Carrera / Programa', value: a?.carrera || 'Licenciatura en Teología', required: true },
+        { name: 'telefono', label: 'Teléfono', value: a?.telefono || '' },
+        { name: 'fechaIngreso', label: 'Fecha de ingreso', value: a?.fechaIngreso || todayISO(), type: 'date' },
+        { name: 'direccion', label: 'Dirección', value: a?.direccion || '', full: true },
+      ],
+      onSubmit: (data) => {
+        if (!data.nombre || !data.matricula || !data.email || !data.password) {
+          showToast('Faltan datos', 'Nombre, matrícula, correo y contraseña son obligatorios.', 'error'); return false;
+        }
+        if (a) {
+          Object.assign(a, { ...data, semestre: Number(data.semestre), role: 'alumno', activo: true });
+        } else {
+          DB.users.push({ id: uid('u'), role: 'alumno', activo: true, ...data, semestre: Number(data.semestre) });
+        }
+        saveDB();
+        showToast('Alumno guardado', 'La información del alumno se guardó correctamente.', 'success');
+        renderAlumnos();
+        renderDashboard();
+        return true;
+      }
+    });
+  }
+
+  function deleteAlumno(id) {
+    const a = getUser(id);
+    if (!a) return;
+    if (!confirmAction(`¿Eliminar al alumno "${a.nombre}"? También se eliminarán sus calificaciones.`)) return;
+    DB.users = DB.users.filter(u => u.id !== id);
+    DB.calificaciones = DB.calificaciones.filter(g => g.alumnoId !== id);
+    saveDB();
+    showToast('Alumno eliminado', 'El alumno fue eliminado del sistema.', 'success');
+    renderAlumnos();
+    renderDashboard();
+  }
+  // ==================== MAESTROS (ADMIN) ===============
